@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Interactive rotor pitch, RPM, simulated dB and browser audio feedback.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<title>Live Demo | Acoustic Noise Tuner</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">ANT<span>•</span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  <div class="navlinks" id="navLinks">
+    <a class="" href="index.html">Home</a>
+    <a class="" href="concept.html">Concept</a>
+    <a class="active" href="demo.html">Live Demo</a>
+    <a class="" href="compare.html">Compare</a>
+    <a class="" href="blade-mechanics.html">How It Works</a>
+    <a class="" href="funfacts.html">Fun Facts</a>
+    <a class="" href="learnmore.html">Learn More</a>
+  </div>
+</nav>
+<main class="demo-page">
+<div class="demo-head">
+  <div><p class="eyebrow">INTERACTIVE EXHIBIT</p><h1>Acoustic <span>Noise Tuner</span></h1><p class="muted">Move the control. Watch the rotor. Hear the simulated change.</p></div>
+  <button class="btn ghost" id="resetBtn" type="button">↻ Reset</button>
+</div>
+<div class="demo-grid">
+<section class="rotor-stage">
+  <div class="pitch-ring"></div><div id="demoRotor" class="demo-rotor"><div class="dblade one"></div><div class="dblade two"></div><div class="dblade three"></div><div class="dhub"></div></div>
+  <div class="stage-label">ROTOR VISUALIZER</div>
+</section>
+<section class="controls glass-card">
+  <div class="reading"><div><span>SIMULATED NOISE</span><strong><span id="dbValue">48.0</span><small> dB</small></strong></div><div class="status" id="status">QUIET</div></div>
+  <div class="meter"><div id="meterFill"></div></div>
+
+  <div class="preset-row" aria-label="Demo presets">
+    <button class="preset" type="button" data-pitch="8" data-rpm="1000">Quiet Cruise</button>
+    <button class="preset" type="button" data-pitch="35" data-rpm="1200">Normal Flight</button>
+    <button class="preset" type="button" data-pitch="70" data-rpm="1600">Max Power</button>
+  </div>
+
+  <label for="pitch">Blade pitch <output id="pitchValue">0°</output></label>
+  <input id="pitch" type="range" min="0" max="90" value="0" aria-label="Blade pitch angle from 0 to 90 degrees">
+  <div class="scale"><span>0°</span><span>45°</span><span>90°</span></div>
+
+  <label for="rpm">Rotor speed <output id="rpmValue">1200 RPM</output></label>
+  <input id="rpm" type="range" min="800" max="1800" value="1200" aria-label="Rotor speed from 800 to 1800 RPM">
+  <div class="scale"><span>800</span><span>1300</span><span>1800</span></div>
+
+  <div class="reference-strip" aria-label="Approximate sound reference">
+    <div class="reference-top"><span>REFERENCE</span><span>≈ vacuum cleaner</span></div>
+    <div class="reference-track"><i style="left:20%"></i><i style="left:50%"></i><i style="left:78%"></i><b id="referenceMarker"></b></div>
+    <div class="reference-scale"><span>50 dB</span><span>70 dB</span><span>90 dB</span><span>100 dB</span></div>
+  </div>
+
+  <div class="audio-row"><button class="btn primary" id="soundBtn" type="button">▶ Enable Sound</button><span id="waveform" class="waveform" aria-label="Sound active" hidden><i></i><i></i><i></i><i></i><i></i></span></div>
+  <div class="insight" id="insight">Start at 0° and slowly increase pitch to discover the change.</div>
+</section>
+</div>
+</main>
+<footer>Interactive Science Exhibit • Acoustic Noise Tuner • ID: 1045</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

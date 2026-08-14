@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Compare your simulated rotor reading with familiar aircraft and everyday sound references.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<title>Compare | Acoustic Noise Tuner</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">ANT<span>•</span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  <div class="navlinks" id="navLinks">
+    <a class="" href="index.html">Home</a>
+    <a class="" href="concept.html">Concept</a>
+    <a class="" href="demo.html">Live Demo</a>
+    <a class="active" href="compare.html">Compare</a>
+    <a class="" href="blade-mechanics.html">How It Works</a>
+    <a class="" href="funfacts.html">Fun Facts</a>
+    <a class="" href="learnmore.html">Learn More</a>
+  </div>
+</nav>
+<main class="page compare-page">
+<p class="eyebrow">REAL-WORLD REFERENCE</p>
+<h1>How loud is that, <span>really?</span></h1>
+<p class="lead compact-lead">Use familiar sounds as a scale for the simulated rotor reading.</p>
+<div class="compare-list">
+  <article class="compare-card glass-card"><div class="compare-info"><span class="compare-rank">01</span><h2>Commercial Jet Takeoff</h2><p>Powerful engine and aerodynamic noise at departure.</p></div><div class="compare-value">100+<small>dB</small></div><div class="compare-bar"><span style="width:100%"></span></div></article>
+  <article class="compare-card glass-card"><div class="compare-info"><span class="compare-rank">02</span><h2>Search & Rescue Rotorcraft</h2><p>Heavy rotorcraft operating with high power demand.</p></div><div class="compare-value">≈95<small>dB</small></div><div class="compare-bar"><span style="width:95%"></span></div></article>
+  <article class="compare-card glass-card"><div class="compare-info"><span class="compare-rank">03</span><h2>Passenger Helicopter</h2><p>A useful reference for everyday rotorcraft sound.</p></div><div class="compare-value">≈90<small>dB</small></div><div class="compare-bar"><span style="width:90%"></span></div></article>
+  <article class="compare-card glass-card"><div class="compare-info"><span class="compare-rank">04</span><h2>Hobby Drone</h2><p>A smaller rotor system with a noticeably lighter acoustic footprint.</p></div><div class="compare-value">≈65<small>dB</small></div><div class="compare-bar"><span style="width:65%"></span></div></article>
+  <article class="compare-card glass-card"><div class="compare-info"><span class="compare-rank">05</span><h2>Human Conversation</h2><p>A familiar baseline for ordinary speech at close range.</p></div><div class="compare-value">≈60<small>dB</small></div><div class="compare-bar"><span style="width:60%"></span></div></article>
+</div>
+<section class="last-reading glass-card"><p class="eyebrow">YOUR LAST DEMO READING</p><h2><span id="lastDb">—</span> dB</h2><p id="closestText" class="muted">Try the Live Demo first to see which reference is closest.</p><a class="btn primary" href="demo.html">Try the Demo →</a></section>
+</main>
+<footer>Interactive Science Exhibit • Acoustic Noise Tuner • ID: 1045</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

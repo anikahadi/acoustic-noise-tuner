@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A conceptual visual explanation of how blade pitch changes airflow and rotor noise.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<title>How It Works | Acoustic Noise Tuner</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">ANT<span>•</span></a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+  <div class="navlinks" id="navLinks">
+    <a class="" href="index.html">Home</a>
+    <a class="" href="concept.html">Concept</a>
+    <a class="" href="demo.html">Live Demo</a>
+    <a class="" href="compare.html">Compare</a>
+    <a class="active" href="blade-mechanics.html">How It Works</a>
+    <a class="" href="funfacts.html">Fun Facts</a>
+    <a class="" href="learnmore.html">Learn More</a>
+  </div>
+</nav>
+<main class="page mechanics-page">
+<p class="eyebrow">BLADE MECHANICS</p>
+<h1>What actually changes<br><span>when pitch changes?</span></h1>
+<div class="mechanics-grid">
+<section class="mechanics-visual glass-card">
+  <div class="svg-wrap">
+    <svg viewBox="0 0 620 420" role="img" aria-label="Conceptual rotor blade diagram showing changing blade pitch and airflow">
+      <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="currentColor"/></marker></defs>
+      <circle cx="310" cy="205" r="92" fill="none" stroke="rgba(85,242,255,.18)" stroke-width="2" stroke-dasharray="6 8"/>
+      <circle cx="310" cy="205" r="26" fill="#171027" stroke="#9B6CFF" stroke-width="3"/>
+      <path class="blade-diagram" d="M310 205 L515 205 L500 220 L310 220 Z" fill="url(#bladeGradient)" />
+      <defs><linearGradient id="bladeGradient" x1="0" x2="1"><stop offset="0" stop-color="#55F2FF"/><stop offset="1" stop-color="#9B6CFF"/></linearGradient></defs>
+      <path class="airflow" d="M420 95 C470 115 500 145 535 180" fill="none" stroke="#55F2FF" stroke-width="3" marker-end="url(#arrow)"/>
+      <path class="airflow airflow-two" d="M420 315 C470 295 500 265 535 230" fill="none" stroke="#55F2FF" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M310 205 A130 130 0 0 1 385 100" fill="none" stroke="#9B6CFF" stroke-width="3"/>
+      <text x="365" y="126" fill="#F4F0FF" font-size="16">angle of attack</text>
+      <text x="25" y="40" fill="#55F2FF" font-size="13" letter-spacing="2">CONCEPTUAL AIRFLOW</text>
+      <text x="25" y="385" fill="#A9A1BD" font-size="13">Blade angle changes → airflow interaction changes</text>
+    </svg>
+  </div>
+  <div class="angle-controls" aria-label="Choose a blade pitch state">
+    <button class="angle-btn active" type="button" data-angle="0">Low Pitch</button>
+    <button class="angle-btn" type="button" data-angle="10">Medium Pitch</button>
+    <button class="angle-btn" type="button" data-angle="-18">High Pitch</button>
+  </div>
+  <div class="angle-state"><span id="angleLabel">LOW PITCH</span><span class="state-dot"></span><span id="angleHint" class="state-text">low angle of attack</span></div>
+</section>
+<section class="step-list">
+  <article class="glass-card step-card"><span class="step-num">01</span><div><h2>Swashplate tilts</h2><p>The control mechanism changes the blade's pitch angle.</p></div></article>
+  <article class="glass-card step-card"><span class="step-num">02</span><div><h2>Blade angle changes</h2><p>The blade meets the surrounding airflow at a different angle.</p></div></article>
+  <article class="glass-card step-card"><span class="step-num">03</span><div><h2>Airflow & noise respond</h2><p>Aerodynamic loading changes, affecting the sound produced by the rotor system.</p></div></article>
+</section>
+</div>
+<div class="notice">Educational note: this is a conceptual visualization of blade mechanics, not a certified engineering model or flight-control simulation.</div>
+</main>
+<footer>Interactive Science Exhibit • Acoustic Noise Tuner • ID: 1045</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
